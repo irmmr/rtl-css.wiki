@@ -1,6 +1,6 @@
 # Directives
 
-## Ignore
+### Ignore
 
 #### Total ignore
 
@@ -38,6 +38,8 @@
 }
 ```
 
+### Remove
+
 #### Total remove
 
 ```css
@@ -70,6 +72,8 @@ a { color: red; }
 }
 ```
 
+### Rename
+
 #### Selector rename
 
 ```css
@@ -88,6 +92,8 @@ a { color: red; }
 }
 ```
 
+### Discard
+
 #### Selector discard
 
 ```css
@@ -101,6 +107,8 @@ a { color: red; }
     float: left;
 }
 ```
+
+### Raw
 
 #### Rules raw
 
