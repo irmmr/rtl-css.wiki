@@ -113,7 +113,7 @@ a { color: red; }
 #### Rules raw
 
 ```css
-/* rtl:raw
+/* rtl:raw:
     font-size: 12px;
     color: red;
 */
